@@ -9,18 +9,24 @@
     <meta property="og:url" content="https://snowfalldev.com/valley-barbershop/" />
     <meta property="og:title" content="Valley Barbershop | Casper, WY" />
     <meta property="og:description" content="See the cuts, find the shop at 818 W 15th St in Casper, and book your next visit on Booksy." />
-    <meta property="og:image" content="https://snowfalldev.com/valley-barbershop/valley-share.jpg" />
+    <meta property="og:image" content="https://snowfalldev.com/valley-barbershop/valley-share.jpg?v=color" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Valley Barbershop’s logo over the record wall and a barber detailing a fade in Casper, Wyoming." />
+    <meta
+      property="og:image:alt"
+      content="Valley Barbershop’s orange and purple logo over the record wall and a barber detailing a fade in Casper, Wyoming."
+    />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Valley Barbershop | Casper, WY" />
     <meta name="twitter:description" content="See the cuts, find the shop at 818 W 15th St in Casper, and book your next visit on Booksy." />
-    <meta name="twitter:image" content="https://snowfalldev.com/valley-barbershop/valley-share.jpg" />
-    <meta name="twitter:image:alt" content="Valley Barbershop’s logo over the record wall and a barber detailing a fade in Casper, Wyoming." />
-    <link rel="image_src" href="https://snowfalldev.com/valley-barbershop/valley-share.jpg" />
-    <link rel="icon" href="valley.png" type="image/png" />
+    <meta name="twitter:image" content="https://snowfalldev.com/valley-barbershop/valley-share.jpg?v=color" />
+    <meta
+      name="twitter:image:alt"
+      content="Valley Barbershop’s orange and purple logo over the record wall and a barber detailing a fade in Casper, Wyoming."
+    />
+    <link rel="image_src" href="https://snowfalldev.com/valley-barbershop/valley-share.jpg?v=color" />
+    <link rel="icon" href="valley-color.png" type="image/png" />
     <title>Valley Barbershop | Casper, WY | Demo</title>
     <style>
       /* DM Sans and DM Mono are licensed under the SIL Open Font License. See font-license.txt. */
@@ -97,15 +103,9 @@
         align-items: center;
       }
       header {
-        height: calc(9.4 * var(--unit));
-        min-height: 94px;
+        height: clamp(76px, 7vw, 108px);
         border-bottom: 2px solid;
         justify-content: space-between;
-      }
-      .brand {
-        width: calc(15.5 * var(--unit));
-        min-width: 135px;
-        transform: translateY(4%);
       }
       nav {
         gap: calc(3 * var(--unit));
@@ -124,33 +124,9 @@
       }
       .hero {
         display: grid;
-        grid-template-columns: 64% 36%;
+        grid-template-columns: 63% 37%;
         align-items: center;
-        padding: calc(3.05 * var(--unit)) 0 calc(3.5 * var(--unit));
-      }
-      .album {
-        position: relative;
-        margin-left: 6%;
-        width: 61.7%;
-        isolation: isolate;
-      }
-      .sleeve {
-        position: relative;
-        filter: brightness(0.805) contrast(1.59);
-        box-shadow:
-          0 1.4vw 1.75vw -1vw #0008,
-          0 0.35vw 0.8vw #0003;
-      }
-      .album::before {
-        content: "";
-        background: url(vinyl.png) center / contain no-repeat;
-        aspect-ratio: 1;
-        width: 101%;
-        position: absolute;
-        left: 39%;
-        top: -0.5%;
-        z-index: -1;
-        filter: drop-shadow(0.15vw 0.7vw 0.45vw #0003);
+        padding: calc(2.25 * var(--unit)) 0 calc(3.2 * var(--unit));
       }
       .location,
       .apparel h2,
@@ -158,11 +134,17 @@
         font: 400 clamp(14px, 1.38vw, 22px) / 1.3 var(--mono);
         letter-spacing: 0.08em;
       }
+      .brand {
+        width: 94%;
+        margin-left: -2.8%;
+        transform: translateY(1%);
+        clip-path: polygon(0 0, 100% 0, 100% 68%, 76% 68%, 74% 72%, 73% 75%, 62% 75%, 62% 100%, 0 100%);
+      }
       .location {
         white-space: nowrap;
       }
       .location span {
-        margin: 0 1em;
+        margin: 0;
       }
       h1 {
         font-size: calc(5.92 * var(--unit));
@@ -299,10 +281,6 @@
           grid-template-columns: 61% 39%;
           padding: 5vw 0;
         }
-        .album {
-          margin-left: 2%;
-          width: 64%;
-        }
         h1 {
           font-size: 6.25vw;
         }
@@ -318,15 +296,8 @@
           width: 89%;
         }
         header {
-          height: 22vw;
-          min-height: 78px;
-          max-height: 115px;
+          height: clamp(57px, 14vw, 76px);
           border-width: 1.5px;
-        }
-        .brand {
-          min-width: 0;
-          width: 28%;
-          max-width: 146px;
         }
         nav {
           font-size: clamp(14px, 3.9vw, 21px);
@@ -335,30 +306,31 @@
         .hero {
           display: flex;
           flex-direction: column;
-          padding: 7.5vw 0 7vw;
-          gap: 8.5vw;
-        }
-        .album {
-          width: min(59vw, 300px);
-          margin: 0;
-          transform: translateX(-19%);
-        }
-        .sleeve {
-          box-shadow:
-            0 2.7vw 3.3vw -2vw #0008,
-            0 0.5vw 1.5vw #0003;
+          padding: 1vw 0 7vw;
+          gap: 2.5vw;
         }
         .copy {
           width: 100%;
           text-align: center;
         }
+        .brand {
+          width: min(100%, 440px);
+          margin: 0;
+          transform: translateY(1%);
+        }
         .location {
-          font-size: clamp(13px, 3.55vw, 18px);
+          font-size: clamp(12px, 3.2vw, 18px);
+        }
+        .location span {
+          display: none;
         }
         h1 {
-          font-size: clamp(44px, 13vw, 74px);
-          margin: 0.32em auto 0.43em;
-          line-height: 0.94;
+          position: absolute;
+          clip-path: inset(50%);
+          width: 1px;
+          height: 1px;
+          overflow: hidden;
+          margin: 0;
         }
         .book {
           width: 100%;
@@ -502,7 +474,7 @@
     <main>
       <div class="top">
         <header class="inside">
-          <img width="1920" height="1356" class="brand" src="valley.png" alt="Valley Barbershop" />
+          <p class="location">CASPER, WY<span> &nbsp; / &nbsp; EST. 2021</span></p>
           <nav aria-label="Main">
             <a href="#visit">Visit</a><a href="#apparel">Apparel</a
             ><a href="https://www.instagram.com/valleybarbershop307/" target="_blank" rel="noopener"
@@ -511,18 +483,8 @@
           </nav>
         </header>
         <section class="hero inside" aria-label="Appointments">
-          <figure class="album">
-            <img
-              width="510"
-              height="510"
-              fetchpriority="high"
-              class="sleeve"
-              src="record-wall.jpg"
-              alt="Framed records and the dryer chair inside Valley Barbershop in Casper"
-            />
-          </figure>
+          <img class="brand" width="2164" height="1528" fetchpriority="high" src="valley-color.png" alt="Valley Barbershop" />
           <div class="copy">
-            <p class="location">CASPER, WY <span>/</span> EST. 2021</p>
             <h1>Valley<br />Barbershop</h1>
             <a class="book" href="https://booksy.com/en-us/543980_valley-barbershop_barber-shop_41147_casper" target="_blank" rel="noopener"
               >Book on Booksy<svg class="out" aria-hidden="true"><use href="#out" /></svg
